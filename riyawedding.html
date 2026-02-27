@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Riya Weds Pankaj</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#1a0000,#4b0000,#000000);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Fireworks Canvas */
+#fireworks{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:1;
+}
+
+/* Glass Modern Card */
+.card{
+position:relative;
+z-index:2;
+max-width:900px;
+margin:60px auto;
+padding:60px 40px;
+border-radius:30px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,215,0,0.4);
+box-shadow:0 0 40px rgba(255,215,0,0.3);
+animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* Ganesh Text */
+.top-text{
+font-size:20px;
+line-height:1.8;
+color:#ffd700;
+margin-bottom:30px;
+}
+
+/* Main Heading */
+h1{
+font-family:'Tangerine',cursive;
+font-size:80px;
+color:gold;
+margin-bottom:25px;
+text-shadow:0 0 25px rgba(255,215,0,0.8);
+}
+
+/* Bride & Groom */
+.bride,.groom{
+font-family:'Tangerine',cursive;
+font-size:70px;
+color:#ffd700;
+margin:15px 0;
+transition:0.4s;
+}
+
+.bride:hover,.groom:hover{
+transform:scale(1.05);
+text-shadow:0 0 30px gold;
+}
+
+/* Sections */
+.section{
+margin-top:25px;
+font-size:17px;
+line-height:1.8;
+color:#f5f5f5;
+}
+
+/* Programme Title */
+.program{
+font-size:28px;
+color:gold;
+margin-top:40px;
+letter-spacing:2px;
+}
+
+/* Venue */
+.location{
+margin-top:20px;
+font-size:17px;
+}
+
+/* Button */
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 40px;
+border-radius:40px;
+background:linear-gradient(45deg,gold,orange);
+color:#4b0000;
+font-weight:600;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px gold;
+}
+
+/* Diya */
+.diya{
+font-size:32px;
+margin-top:30px;
+animation:flicker 1.2s infinite alternate;
+}
+
+@keyframes flicker{
+from{opacity:0.7; text-shadow:0 0 10px orange;}
+to{opacity:1; text-shadow:0 0 30px gold;}
+}
+
+/* Footer */
+.footer{
+margin-top:30px;
+color:#ffd700;
+font-size:15px;
+}
+
+/* Floating Petals */
+.petal{
+position:fixed;
+top:-20px;
+font-size:18px;
+animation:fall linear infinite;
+z-index:1;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+/* Responsive */
+@media(max-width:768px){
+h1{font-size:55px;}
+.bride,.groom{font-size:50px;}
+.card{padding:40px 20px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Music -->
+<audio id="bgMusic" loop>
+<source src="shehnai.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🎆 Fireworks -->
+<canvas id="fireworks"></canvas>
+
+<!-- 🌸 Petals Script -->
+<script>
+for(let i=0;i<25;i++){
+let petal=document.createElement("div");
+petal.className="petal";
+petal.innerHTML="🌸";
+petal.style.left=Math.random()*100+"vw";
+petal.style.animationDuration=(6+Math.random()*6)+"s";
+document.body.appendChild(petal);
+}
+</script>
+
+<div class="card">
+
+<div class="top-text">
+॥ श्री गणेशाय नमः ॥<br>
+विघ्न हरण मंगल करण श्री गणपति जी महाराज ।<br>
+प्रथम निमंत्रण आपको पूर्ण करियो काज ॥
+</div>
+
+<h1>Wedding Invitation</h1>
+
+<div class="section">
+Smt. Satya Devi w/o Late Sh. Barkha Ram<br>
+requests the honour of your gracious presence at the wedding ceremony of her loving grand daughter
+</div>
+
+<div class="bride">Riya</div>
+
+<div class="section">
+(D/o Sh. Kuldeep Kumar & Late Smt. Sushma Rani)
+</div>
+
+<div style="font-size:28px; margin-top:10px;">💐 with 💐</div>
+
+<div class="groom">Pankaj</div>
+
+<div class="section">
+(S/o Smt. Anju Devi & Sh. Vijay Kumar<br>
+of #325A, Khushal Enclave, Zirakpur)
+</div>
+
+<div class="program">Programme</div>
+
+<div class="section">
+<strong>Wednesday, 11th March, 2026</strong><br>
+Jago – 8:00 pm<br>
+At #4398, Isha Nagari, Uchi Gali, Kharar, Distt. Mohali
+</div>
+
+<div class="section">
+<strong>Thursday, 12th March, 2026</strong><br>
+Reception of Barat – 7:00 pm<br>
+Dinner – 9:00 pm<br>
+Doli – Taaron Ki Chhaon Mein
+</div>
+
+<div class="location">
+<strong>Venue:</strong><br>
+Parshuram Bhawan,<br>
+Arya College Road, Near Bibi Ji Da Mandir, Kharar
+</div>
+
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Parshuram+Bhawan+Kharar" target="_blank">
+📍 View Location
+</a>
+
+<div class="section">
+<strong>R.S.V.P.</strong><br>
+Inder Kumar & All Kansal Family<br>
+M: 9041680763, 8968943074
+</div>
+
+<div class="footer">
+With Best Compliments From: All Relatives & Friends<br>
+Family Stars: Chiranshu, Jatin
+</div>
+
+<div class="diya">🪔 🪔 🪔</div>
+
+</div>
+
+<!-- 🎵 Play Music on First Click -->
+<script>
+document.addEventListener("click", function(){
+document.getElementById("bgMusic").play();
+}, { once:true });
+</script>
+
+<!-- 🎆 Smooth Fireworks -->
+<script>
+const canvas=document.getElementById("fireworks");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+window.addEventListener("resize",()=>{
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+});
+
+let particles=[];
+
+function createFirework(){
+let x=Math.random()*canvas.width;
+let y=Math.random()*canvas.height/2;
+for(let i=0;i<60;i++){
+particles.push({
+x:x,
+y:y,
+angle:Math.random()*2*Math.PI,
+speed:Math.random()*4+1,
+alpha:1,
+color:"hsl("+Math.random()*360+",100%,60%)"
+});
+}
+}
+
+function animate(){
+ctx.fillStyle="rgba(0,0,0,0.15)";
+ctx.fillRect(0,0,canvas.width,canvas.height);
+
+particles.forEach((p,i)=>{
+p.x+=Math.cos(p.angle)*p.speed;
+p.y+=Math.sin(p.angle)*p.speed;
+p.alpha-=0.015;
+ctx.globalAlpha=p.alpha;
+ctx.fillStyle=p.color;
+ctx.fillRect(p.x,p.y,3,3);
+if(p.alpha<=0) particles.splice(i,1);
+});
+
+ctx.globalAlpha=1;
+
+if(Math.random()<0.04) createFirework();
+
+requestAnimationFrame(animate);
+}
+
+animate();
+</script>
+
+</body>
+</html>
